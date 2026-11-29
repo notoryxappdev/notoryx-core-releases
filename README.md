@@ -14,8 +14,12 @@ This repository hosts NOTORYX Core builds for Android and Mac. Get the latest fr
 
 New since rc.47: **multiple radios**, **notifications for each channel** (all, mentions only or muted), an **airtime estimate** while you type, **KML and GeoJSON import**, a **firmware update guide**, and lower CPU use over USB on Mac. Not yet tested on real radios or phones.
 
-**Test build: [10.1.0-rc.29](../../releases/tag/v10.1.0-rc.29)** (28 November 2026), Android and Mac. The 10.1.0 test builds add:
+**Test build: [10.1.0-rc.32](../../releases/tag/v10.1.0-rc.32)** (29 November 2026), Android and Mac. The 10.1.0 test builds add:
 
+- **Clearer delivery** (rc.30 to rc.32): delivered direct messages say whether they went **routed** or by **flood**, a retry that falls back to flood says **trying flood**, and **trace map** legs are coloured by signal quality.
+- **Tap a position** (rc.30): GPS coordinates in messages open on the map or in your maps app, or copy in any format, or share.
+- **Auto-add hop limit** (rc.30): only auto-add nodes within a set number of hops, on radios whose firmware supports it. Also **16 contact colours** and **QR codes from a photo**.
+- **Tidier lists** (rc.31, rc.32): the Chats tab lists only contacts you have messaged, and the **Channels** list shows only channels.
 - **Share network stats** (rc.29, off by default): a switch in Settings. While it is on, the app sends one small summary every five minutes of what your radio heard: how many packets, the best signal, the most hops and a short scrambled ID for each node heard. The summaries feed the live network numbers on [meshmayhem.org/notoryx](https://meshmayhem.org/notoryx/). Never message text, names, keys, locations or anything about your own radio. Sending tells that site your IP address, which is why it stays off until you turn it on.
 - **Signal details on every node** (rc.28): **RSSI and SNR** shown on the Nodes list and node detail, a **reachability label** so you can see at a glance whether a node can be reached right now, an **RF-neighbours panel** that lists nodes your radio hears directly, a **hop count badge** on each row, and **recency** showing how long ago a node was last heard.
 - **Coverage map** (rc.23+): one tap to submit your coverage data to [coverage.meshmayhem.org](https://coverage.meshmayhem.org). No account needed.
@@ -26,7 +30,7 @@ New since rc.47: **multiple radios**, **notifications for each channel** (all, m
 - A **live traffic map** that draws heard packets hop by hop, a **stale-node badge**, **range rings**, an on-device **spam filter** for channel chats (SOS and emergency posts are never filtered) and **reset routing** (rc.7 to rc.10).
 - From rc.1 to rc.6: a **compass that points to any node**, a **photo or color for any node**, your own **background**, the **Fresnel zone** on line of sight, **failed sends marked in the Nodes list**, chats that stay open while a dropped link reconnects, **Map + coverage**, **SOS resume** after a restart, identity key backup and a map-as-a-list view for screen readers.
 
-rc.27 was installed and checked on Android and Mac. Radio tests for the newest builds are still pending. 10.0.0 stays the one to rely on.
+rc.31 was installed on Android and Mac. Radio tests for the newest builds are still pending. 10.0.0 stays the one to rely on.
 
 **Report a problem:** [open an issue](../../issues).
 
