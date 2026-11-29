@@ -14,8 +14,9 @@ This repository hosts NOTORYX Core builds for Android and Mac. Get the latest fr
 
 New since rc.47: **multiple radios**, **notifications for each channel** (all, mentions only or muted), an **airtime estimate** while you type, **KML and GeoJSON import**, a **firmware update guide**, and lower CPU use over USB on Mac. Not yet tested on real radios or phones.
 
-**Test build: [10.1.0-rc.28](../../releases/tag/v10.1.0-rc.28)** (28 November 2026), Android and Mac. The 10.1.0 test builds add:
+**Test build: [10.1.0-rc.29](../../releases/tag/v10.1.0-rc.29)** (28 November 2026), Android and Mac. The 10.1.0 test builds add:
 
+- **Share network stats** (rc.29, off by default): a switch in Settings. While it is on, the app sends one small summary every five minutes of what your radio heard: how many packets, the best signal, the most hops and a short scrambled ID for each node heard. The summaries feed the live network numbers on [meshmayhem.org/notoryx](https://meshmayhem.org/notoryx/). Never message text, names, keys, locations or anything about your own radio. Sending tells that site your IP address, which is why it stays off until you turn it on.
 - **Signal details on every node** (rc.28): **RSSI and SNR** shown on the Nodes list and node detail, a **reachability label** so you can see at a glance whether a node can be reached right now, an **RF-neighbours panel** that lists nodes your radio hears directly, a **hop count badge** on each row, and **recency** showing how long ago a node was last heard.
 - **Coverage map** (rc.23+): one tap to submit your coverage data to [coverage.meshmayhem.org](https://coverage.meshmayhem.org). No account needed.
 - **BLACKOUT look** (rc.17): a new steel eagle-N app icon and a matte-black **BLACKOUT** theme as the default, as in the screenshots here. Tactical, Okabe-Ito, Night Ops and Seasonal stay; Blaze, Neon Anarchy, Pink Overload and Bare Beauty are retired, and anyone using them moves to BLACKOUT.
@@ -152,6 +153,7 @@ NOTORYX Core turns your phone or Mac and a [MeshCore](https://meshcore.io/) radi
 - **Encrypted backup and restore** of settings, contacts and keys, with your message history (merged on restore). A restore is all or nothing.
 - **Team setup:** share radio settings, channels, waypoints and routes by QR code or file, passphrase-encrypted.
 - **Community moderation** (off by default): report spam to human moderators.
+- **Share network stats** (off by default): add what your radio hears to the live network numbers on meshmayhem.org. Counts, best signal, most hops and scrambled node IDs only.
 - **Battery saver**, adjustable refresh rate and app-icon shortcuts.
 - **Five themes:** BLACKOUT (default from rc.17; matte black, steel and frost, with signal, warning and SOS colors kept), Tactical, Okabe-Ito (color-blind safe), Night Ops (low light) and Seasonal, all meeting WCAG AA contrast. An optional second theme for dark mode, and your own **background** (color, gradient, color blend or photo).
 - **Node looks:** give any node a color or photo.
