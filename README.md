@@ -14,8 +14,10 @@ This repository hosts NOTORYX Core builds for Android and Mac. Get the latest fr
 
 New since rc.47: **multiple radios**, **notifications for each channel** (all, mentions only or muted), an **airtime estimate** while you type, **KML and GeoJSON import**, a **firmware update guide**, and lower CPU use over USB on Mac. Not yet tested on real radios or phones.
 
-**Test build: [10.1.0-rc.33](../../releases/tag/v10.1.0-rc.33)** (29 November 2026), Android and Mac. The 10.1.0 test builds add:
+**Test build: [10.1.0-rc.34](../../releases/tag/v10.1.0-rc.34)** (30 November 2026), Android and Mac. The 10.1.0 test builds add:
 
+- **SQLite contact store** (rc.34): contacts now persist in a per-radio sqlite3 table instead of a JSON blob; existing contacts migrate automatically on first launch.
+- **Incremental trace fallback** (rc.34): when a path trace times out, strips hops from the far end one at a time until a hop responds, showing exactly where a path breaks.
 - **Bot Mode commands without the !** (rc.33): `ping`, `status`, `dice 2d6` and the rest (the old `!ping` still works), plus **signal** (the SNR your message arrived at and its hops) and **dist** (how far away and which way you are; only with location replies on, never in channels).
 - **Clearer delivery** (rc.30 to rc.32): delivered direct messages say whether they went **routed** or by **flood**, a retry that falls back to flood says **trying flood**, and **trace map** legs are coloured by signal quality.
 - **Tap a position** (rc.30): GPS coordinates in messages open on the map or in your maps app, or copy in any format, or share.
@@ -31,7 +33,7 @@ New since rc.47: **multiple radios**, **notifications for each channel** (all, m
 - A **live traffic map** that draws heard packets hop by hop, a **stale-node badge**, **range rings**, an on-device **spam filter** for channel chats (SOS and emergency posts are never filtered) and **reset routing** (rc.7 to rc.10).
 - From rc.1 to rc.6: a **compass that points to any node**, a **photo or color for any node**, your own **background**, the **Fresnel zone** on line of sight, **failed sends marked in the Nodes list**, chats that stay open while a dropped link reconnects, **Map + coverage**, **SOS resume** after a restart, identity key backup and a map-as-a-list view for screen readers.
 
-rc.33 was installed on Android and Mac. Radio tests for the newest builds are still pending. 10.0.0 stays the one to rely on.
+rc.33 was installed on Android and Mac. rc.34 is untested on radios. Radio tests for the newest builds are still pending. 10.0.0 stays the one to rely on.
 
 **Report a problem:** [open an issue](../../issues).
 
